@@ -16,16 +16,16 @@ CIP represents each vehicle crop with 247 imaging-phenotype attributes organized
 
 | Group | Prefix | Number of attributes |
 |---|---|---:|
-| First-order intensity (一阶强度) | `img_firstorder` | 18 |
-| Color (颜色) | `img_color` | 70 |
-| Texture (纹理) | `img_texture` | 75 |
-| Edge (边缘) | `img_edge` | 20 |
-| Frequency (频域) | `img_frequency` | 8 |
-| Multiscale (多尺度) | `img_multiscale` | 56 |
+| First-order intensity | `img_firstorder` | 18 |
+| Color | `img_color` | 70 |
+| Texture | `img_texture` | 75 |
+| Edge | `img_edge` | 20 |
+| Frequency | `img_frequency` | 8 |
+| Multiscale | `img_multiscale` | 56 |
 | **Total** |  | **247** |
 
 <details>
-<summary><strong>1. First-order intensity (一阶强度) — 18 attributes</strong></summary>
+<summary><strong>1. First-order intensity — 18 attributes</strong></summary>
 
 | No. | Attribute identifier |
 |---:|---|
@@ -51,7 +51,7 @@ CIP represents each vehicle crop with 247 imaging-phenotype attributes organized
 </details>
 
 <details>
-<summary><strong>2. Color (颜色) — 70 attributes</strong></summary>
+<summary><strong>2. Color — 70 attributes</strong></summary>
 
 | No. | Attribute identifier |
 |---:|---|
@@ -129,7 +129,7 @@ CIP represents each vehicle crop with 247 imaging-phenotype attributes organized
 </details>
 
 <details>
-<summary><strong>3. Texture (纹理) — 75 attributes</strong></summary>
+<summary><strong>3. Texture — 75 attributes</strong></summary>
 
 | No. | Attribute identifier |
 |---:|---|
@@ -212,7 +212,7 @@ CIP represents each vehicle crop with 247 imaging-phenotype attributes organized
 </details>
 
 <details>
-<summary><strong>4. Edge (边缘) — 20 attributes</strong></summary>
+<summary><strong>4. Edge — 20 attributes</strong></summary>
 
 | No. | Attribute identifier |
 |---:|---|
@@ -240,7 +240,7 @@ CIP represents each vehicle crop with 247 imaging-phenotype attributes organized
 </details>
 
 <details>
-<summary><strong>5. Frequency (频域) — 8 attributes</strong></summary>
+<summary><strong>5. Frequency — 8 attributes</strong></summary>
 
 | No. | Attribute identifier |
 |---:|---|
@@ -256,7 +256,7 @@ CIP represents each vehicle crop with 247 imaging-phenotype attributes organized
 </details>
 
 <details>
-<summary><strong>6. Multiscale (多尺度) — 56 attributes</strong></summary>
+<summary><strong>6. Multiscale — 56 attributes</strong></summary>
 
 | No. | Attribute identifier |
 |---:|---|
